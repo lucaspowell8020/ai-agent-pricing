@@ -2,7 +2,7 @@
   "$schema": "./pricing.schema.json",
   "source": "https://agentshortlist.com",
   "sourceRepo": "https://github.com/lucaspowell8020/agentshortlist",
-  "verifiedDate": "2026-12-05",
+  "verifiedDate": "2026-12-08",
   "verificationCadence": "daily",
   "verificationMethod": "Pricing is verified daily against vendor sources. Small drift (under 25% on input and output) is auto-applied; larger changes are reviewed by a human editor before publication. Vendor pricing pages are the canonical source of truth.",
   "license": "CC-BY-4.0",
@@ -543,8 +543,8 @@
       "slug": "qwen3-8-flash",
       "name": "Qwen3.8 Flash",
       "vendor": "Alibaba",
-      "inputPricePerMillion": 0.15,
-      "outputPricePerMillion": 0.47,
+      "inputPricePerMillion": 0.113,
+      "outputPricePerMillion": 0.382,
       "contextWindow": 1000000,
       "tier": "value"
     }
